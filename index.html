@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Segreti dei Circuiti di Formula 1</title>
+<meta name="description" content="I dettagli strani dei circuiti di Formula 1 e il motivo tecnico dietro di essi.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Segreti dei Circuiti di Formula 1</h1>
+    <p class="subtitle">I dettagli che sembrano strani e hanno un motivo tecnico. Per Matthias, appassionato di F1.</p>
+    <div class="hero-badge">Nessun account. Nessuna chiave. Solo curiosità.</div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Filtri e ricerca">
+    <div class="search-wrap">
+      <input type="search" id="search" placeholder="Cerca per circuito o parola..." aria-label="Cerca">
+    </div>
+    <div class="filters">
+      <select id="filterCircuit" aria-label="Filtra per circuito">
+        <option value="">Tutti i circuiti</option>
+      </select>
+      <select id="filterType" aria-label="Filtra per tipo di dettaglio">
+        <option value="">Tutti i tipi</option>
+      </select>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="maps" aria-label="Mappe semplificate">
+    <h2>Mappe semplificate dei circuiti principali</h2>
+    <div class="map-grid" id="mapGrid"></div>
+  </section>
+
+  <section class="cards" aria-label="Schede">
+    <h2>Schede dei segreti</h2>
+    <div id="cardsContainer" class="cards-grid"></div>
+    <div id="emptyState" class="empty" hidden>Nessuna scheda trovata.</div>
+  </section>
+
+  <section class="quiz" aria-label="Quiz finale">
+    <h2>Quiz finale</h2>
+    <p>6 domande pescate a caso dalle schede. Mettiti alla prova!</p>
+    <button id="startQuiz" class="btn primary">Inizia il quiz</button>
+    <div id="quizArea" hidden></div>
+    <div id="quizResult" hidden></div>
+  </section>
+</main>
+
+<footer>
+  <p>App educativa, nessun dato raccolto, nessun account richiesto. Disegni SVG originali.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
